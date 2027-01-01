@@ -249,3 +249,10 @@ document.addEventListener("change", (event) => {
   showSummary();
   renderMyDrives();
 });
+
+// Copies the chosen file's name into the text box
+document.querySelector("#resume-file").addEventListener("change", (event) => {
+  const [file] = event.target.files;
+  form.elements.resumeName.value = file ? file.name : "";
+  document.querySelector("#resume-error").textContent = "";
+});

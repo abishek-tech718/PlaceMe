@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="PlaceMe: check eligibility and register for campus placement drives.">
   <title>PlaceMe - Campus Placement Drive Registration</title>
+  <link rel="icon" href="assets/images/placeholder.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600&amp;display=swap">
@@ -123,6 +124,9 @@
       </div>
 
       <form id="register-form" novalidate>
+        <label for="resume-file">Choose your resume (PDF)</label>
+        <input type="file" id="resume-file" accept=".pdf,application/pdf">
+
         <label for="resume-name">Resume file name (.pdf)</label>
         <input type="text" id="resume-name" name="resumeName" pattern=".+\.[pP][dD][fF]" required>
         <p id="resume-error" aria-live="polite"></p>

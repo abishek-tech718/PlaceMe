@@ -1,0 +1,49 @@
+/* Tablets: 600px and up */
+@media (min-width: 600px) {
+  main {
+    padding: var(--space-4);
+  }
+
+  #drives {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto 1fr;
+    grid-template-areas:
+      "title title"
+      "profile filters"
+      "profile status"
+      "profile cards"
+      "profile details";
+    align-content: start;
+  }
+}
+
+/* Small laptops: 900px and up */
+@media (min-width: 900px) {
+  nav {
+    order: 0;
+    flex-basis: auto;
+    margin-left: auto;
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+
+  #drives {
+    grid-template-columns: 16rem minmax(0, 1fr);
+  }
+
+  /* Profile stays visible while the drives scroll */
+  #profile {
+    position: sticky;
+    top: 5rem;
+  }
+}
+
+/* Large screens: 1200px and up */
+@media (min-width: 1200px) {
+  #drives {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    column-gap: var(--space-4);
+  }
+}

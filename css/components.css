@@ -1,0 +1,142 @@
+/* Tables: scroll sideways on small screens */
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+th,
+td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border: 1px solid var(--color-border);
+}
+
+th {
+  background-color: var(--color-surface);
+}
+
+/* Cards and panels */
+.drive-card,
+#profile,
+#drive-details,
+#eligibility-summary,
+#register-form {
+  padding: var(--space-3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.drive-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.drive-card:hover,
+.drive-card:focus-within {
+  border-color: var(--color-primary);
+  transform: translateY(-4px);
+}
+
+.drive-card p,
+.drive-card h3 {
+  margin-bottom: 0;
+}
+
+.logo {
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-sm);
+  border: 1px solid currentColor;
+  border-radius: var(--radius);
+}
+
+.badge-success {
+  color: var(--color-success);
+}
+
+.badge-warning {
+  color: var(--color-warning);
+}
+
+.badge-error {
+  color: var(--color-error);
+}
+
+/* Registration form */
+#register-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  max-width: 32rem;
+}
+
+#location-field {
+  max-width: 100%;
+}
+
+#location-field label {
+  display: block;
+}
+
+#register-form p {
+  margin-bottom: 0;
+  color: var(--color-error);
+  font-size: var(--font-size-sm);
+}
+
+/* Messages */
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+/* Toast messages */
+#toast {
+  position: fixed;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-width: calc(100% - var(--space-5));
+}
+
+.toast-message {
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-surface);
+  border: 2px solid currentColor;
+  border-radius: var(--radius);
+}
+
+.toast-success {
+  color: var(--color-success);
+}
+
+.toast-warning {
+  color: var(--color-warning);
+}
+
+.toast-error {
+  color: var(--color-error);
+}

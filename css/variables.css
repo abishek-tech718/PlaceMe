@@ -1,0 +1,48 @@
+/* Light theme (default) */
+:root {
+  --color-primary: hsl(215, 70%, 38%);
+  --color-secondary: hsl(265, 45%, 45%);
+  --color-on-primary: hsl(0, 0%, 100%);
+  --color-bg: hsl(210, 30%, 97%);
+  --color-surface: hsl(0, 0%, 100%);
+  --color-text: hsl(215, 30%, 15%);
+  --color-text-muted: hsl(215, 16%, 38%);
+  --color-border: hsl(214, 20%, 82%);
+  --color-success: hsl(140, 65%, 25%);
+  --color-warning: hsl(32, 90%, 30%);
+  --color-error: hsl(0, 70%, 42%);
+
+  --font-heading: "Poppins", Arial, sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-xxl: 2rem;
+  --line-height: 1.6;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+
+  --radius: 8px;
+  --transition: 0.3s ease;
+}
+
+/* Dark theme: overrides colours only */
+[data-theme="dark"] {
+  --color-primary: hsl(213, 90%, 72%);
+  --color-secondary: hsl(265, 80%, 78%);
+  --color-on-primary: hsl(215, 40%, 10%);
+  --color-bg: hsl(215, 30%, 9%);
+  --color-surface: hsl(215, 25%, 14%);
+  --color-text: hsl(210, 30%, 93%);
+  --color-text-muted: hsl(214, 20%, 70%);
+  --color-border: hsl(215, 18%, 30%);
+  --color-success: hsl(140, 55%, 62%);
+  --color-warning: hsl(40, 90%, 62%);
+  --color-error: hsl(0, 85%, 72%);
+}

@@ -140,3 +140,7 @@ th {
 .toast-error {
   color: var(--color-error);
 }
+/* Gap between the summary box and the form */
+#eligibility-summary {
+  margin-bottom: var(--space-3);
+}

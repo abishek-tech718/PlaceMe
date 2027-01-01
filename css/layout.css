@@ -106,3 +106,10 @@ footer {
 footer p {
   margin-bottom: 0;
 }
+
+/* Home hero */
+#home {
+  min-height: 60vh;
+  padding-inline: var(--space-3);
+  background: linear-gradient(135deg, var(--color-surface), var(--color-bg));
+}

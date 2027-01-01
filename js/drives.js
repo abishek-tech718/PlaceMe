@@ -92,6 +92,7 @@ const createCard = (drive) => {
     createEl("p", `Departments: ${drive.criteria.depts.join(", ")}`),
     createBadge(deadlineText(drive.deadline), closed ? "error" : "warning")
   );
+  card.lastElementChild.classList.add("badge-deadline");
 
   if (state.student) {
     const eligible = isEligible(drive, state.student);

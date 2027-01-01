@@ -1,0 +1,108 @@
+/* Sticky header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+header > a {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-lg);
+  text-decoration: none;
+}
+
+/* On mobile the links move to a second row */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  order: 3;
+  flex-basis: 100%;
+  gap: var(--space-3);
+}
+
+/* Main content and sections */
+main {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: var(--space-3);
+}
+
+section {
+  padding: var(--space-5) 0;
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 8rem;
+}
+
+/* Drives layout: one column on mobile */
+#drives {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "title"
+    "profile"
+    "filters"
+    "status"
+    "cards"
+    "details";
+  gap: var(--space-3);
+}
+
+#drives > h2 {
+  grid-area: title;
+  margin-bottom: 0;
+}
+
+#profile {
+  grid-area: profile;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  gap: var(--space-2);
+}
+
+#filters {
+  grid-area: filters;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+#drive-status {
+  grid-area: status;
+  margin-bottom: 0;
+}
+
+#drive-grid {
+  grid-area: cards;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-3);
+}
+
+#drive-details {
+  grid-area: details;
+}
+
+/* Footer */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-3);
+  background-color: var(--color-surface);
+}
+
+footer p {
+  margin-bottom: 0;
+}
